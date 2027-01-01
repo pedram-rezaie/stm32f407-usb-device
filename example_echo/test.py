@@ -1,4 +1,4 @@
-# echo test for example/main.c: sends messages of different sizes and checks
+# echo test for example_echo/main.c: sends messages of different sizes and checks
 # that each one comes back unchanged
 # needs: pip install pyusb libusb-package, and the example firmware running
 import random
@@ -9,7 +9,7 @@ import usb.core
 
 VID, PID = 0x1209, 0x0001
 EP_OUT, EP_IN = 0x01, 0x81
-MAX = 100           # BUFFER_SIZE in example/main.c
+MAX = 100           # BUFFER_SIZE in example_echo/main.c
 PACKET = 64         # full-speed bulk max packet size
 
 
